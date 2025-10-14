@@ -1,0 +1,106 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+.container{
+    height: 100vh;
+    width: 100vw;
+    background-color: #4e4d4d;
+}
+#image{
+    width: 35px;
+    height: 35px;
+    position: absolute;
+    top: 30px;
+    left: 20px;
+    cursor: pointer;
+
+}
+#image2{
+    width: 60px;
+    height: 60px;
+    position: absolute;
+    top: 18px;
+    left: 15px;
+    cursor: pointer;
+}
+h1{
+    position: absolute;
+    top: 15px;
+    left: 85px;
+    font-family: ui-monospace;
+    text-transform: capitalize;
+    font-size:50px;
+    color: white;
+}
+.menu_box{
+    height: 100%;
+    width: 18%;
+    background-color: #414141;
+}
+#unorder_list{
+    position: absolute;
+    left: 1px;
+    top: 15%;
+    font-size: xx-large;
+    list-style:none;
+    
+}
+a{
+    text-decoration: none;
+    text-transform: capitalize;
+    display: block;
+    color: white;
+    font-family: ui-monospace;
+    font-weight: 500;
+    font-size: 35px;
+}
+li{
+    margin: 7px;
+    /* padding: 10px 60px ; */
+    padding: 10px 60px 10px 5px;
+    /* background-color: antiquewhite; */
+    /* border: 2px solid black; */
+    border-radius: 20px;
+}
+#li1:hover{
+    background-color: #2d2d2d;
+    transform: scale(1.1);
+    transition: all .5s ease-in-out ;
+}
+#li2:hover{
+    background-color: #2d2d2d;
+    transform: scale(1.1);
+    transition: all .5s ease-in-out ;
+}
+#li3:hover{
+    background-color: #2d2d2d;
+    transform: scale(1.1);
+    transition: all .5s ease-in-out ;
+}
+#li4:hover{
+    background-color: #2d2d2d;
+    transform: scale(1.1);
+    transition: all .5s ease-in-out ;
+}
+#li5:hover{
+    background-color: #2d2d2d;
+    transform: scale(1.1);
+    transition: all .5s ease-in-out ;
+}
+#li6:hover{
+    background-color: #2d2d2d;
+    transform: scale(1.1);
+    transition: all .5s ease-in-out ;
+}
+#li7:hover{
+    background-color: #2d2d2d;
+    transform: scale(1.1);
+    transition: all .5s ease-in-out ;
+}
+#li8:hover{
+    background-color: #2d2d2d;
+    transform: scale(1.1);
+    transition: all .5s ease-in-out ;
+}
